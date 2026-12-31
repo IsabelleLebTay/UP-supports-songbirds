@@ -1,6 +1,6 @@
 # Understory protection supports forest songbirds but does not offset regional fire-driven losses to old forest occupancy
 
-Code for Lebeuf-Taylor, I., T. Hart, T. Habib, and E. Bayne. *Ecological Applications* (in review).
+Code for Lebeuf-Taylor, I., T. Hart, T. Habib, and E. Bayne. *Ecological Applications* (accepted).
 
 Data: [Borealis, doi:10.5683/SP3/OZUBY9](https://doi.org/10.5683/SP3/OZUBY9)
 Contact: Isabelle Lebeuf-Taylor, University of Alberta
@@ -11,7 +11,7 @@ Autonomous recording units surveyed 162 sites in 54 clusters, each with one conv
 
 ## Data
 
-Download the files from Borealis into `Data/`.
+Download the files from Borealis into `Data/`, choosing **Original File Format** (the default `.tab` versions will not be found by the scripts).
 
 | File | Contents |
 | --- | --- |
